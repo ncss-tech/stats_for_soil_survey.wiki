@@ -337,7 +337,7 @@ pedons_sp <- as(pedons2, "SpatialPointsDataFrame")
 plot(pedons_sp, add = TRUE)
 ```
 
-![plot of chunk unnamed-chunk-2](https://github.com/ncss-tech/stats_for_soil_survey/tree/master/chapters/7_Generalized_linear_models/figure/unnamed-chunk-2-2.png)
+![plot of chunk unnamed-chunk-2](https://github.com/ncss-tech/stats_for_soil_survey/blob/master/chapters/7_Generalized_linear_models/figure/unnamed-chunk-2-2.png)
 
 ```r
 # Beware some points that fall outside of CA794 are not show here. Some are way outside of CA794.
@@ -423,7 +423,7 @@ data_m <- melt(data_m, id = "argillic.horizon")
 bwplot(argillic.horizon ~ value | variable, data = data_m, scales = list(x = "free"), as.table = TRUE)
 ```
 
-![plot of chunk More](figure/More-1.png)
+![plot of chunk More](https://github.com/ncss-tech/stats_for_soil_survey/blob/master/chapters/7_Generalized_linear_models/figure/More-1.png)
 
 ```r
 # Argillic horizons seem to occur over a limited range of twi and z2str. So lets rescale those variables by substracting their median
