@@ -141,7 +141,7 @@ s_m <- melt(s[c("argillic.horizon", "slope_field", "elev_field", "bedrckdepth", 
 bwplot(argillic.horizon ~ value | variable, data = s_m, scales = list(x = "free"))
 ```
 
-![plot of chunk unnamed-chunk-2](https://github.com/ncss-tech/stats_for_soil_survey/tree/master/chapters/7_Generalized_linear_models/figure/unnamed-chunk-2-1.png)
+![plot of chunk unnamed-chunk-2](https://github.com/ncss-tech/stats_for_soil_survey/blob/master/chapters/7_Generalized_linear_models/figure/unnamed-chunk-2-1.png)
 
 ```r
 # We can see a variety of landforms have been used. Some more frequently than others. Overall argillic horizons seem to concide with fan remnants.
